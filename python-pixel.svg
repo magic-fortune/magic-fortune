@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 112 42" width="224" height="84" role="img" aria-label="Python"><title>Python</title>
+ <defs><linearGradient id="base" x2="0" y2="1"><stop offset="0" stop-color="#202b5a" stop-opacity="1"/><stop offset="0.61" stop-color="#111939" stop-opacity="1"/><stop offset="1" stop-color="#10132e" stop-opacity="1"/></linearGradient></defs>
+<path fill="#090c24" d="M6 0H106v2h4v4h2v28h-2v4h-4v2H6v-2H2v-4H0V6h2V2h4Z" transform="translate(0 2)"/>
+<path fill="#4b5285" d="M6 0H106v2h4v4h2v28h-2v4h-4v2H6v-2H2v-4H0V6h2V2h4Z" />
+<path fill="url(#base)" d="M6 2H106v2h3v2h1v27h-1v3h-3v2H6v-2H3v-3H2V6h1V4h3Z" />
+<path fill="#a499e6" d="M7 1H105v1H7Z" opacity=".5"/>
+<g transform="translate(9 7) scale(.8)" shape-rendering="crispEdges">
+<path fill="#4198d2" d="M12 2h8v1h2v1h1v8h-1v2h-2v1h-8v1h-2v1H9v2H8v4H5v-1H4v-1H3v-2H2v-6h1v-2h1v-1h2V9h10V8H9V5h1V4h1V3h1Z"/>
+<path fill="#3573a6" d="M2 16h1v-1h3v-1h5v-1h5v-1h4v-1h3v1h-1v2h-2v1h-8v1h-2v1H9v2H8v4H5v-1H4v-1H3v-2H2Z"/>
+<path fill="#ffffff" d="M12 5h2v2h-2Z"/>
+<path fill="#ffda49" d="M20 30h-8v-1h-2v-1H9v-8h1v-2h2v-1h8v-1h2v-1h1v-2h1V9h3v1h1v1h1v2h1v6h-1v2h-1v1h-2v1H16v1h7v3h-1v1h-1v1h-1Z"/>
+<path fill="#ffbf32" d="M11 28h4v-1h4v-1h4v1h-1v1h-1v1h-1v1h-8v-1h-1Z"/>
+<path fill="#d68b1a" d="M18 25h2v3h-2Z"/>
+<path fill="#ffffff" d="M18 25h2v2h-2Z"/>
+
+</g>
+<text x="40" y="25.4" fill="#fff9ed" font-size="15.5" font-weight="bold" font-family="Menlo,Consolas,monospace" letter-spacing="-.6">Python</text>
+<path fill="#ffde81" d="M103 6h2v2h-2Z" />
+</svg>
