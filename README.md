@@ -21,7 +21,7 @@ Each train represents a quantum processor. In this example, waiting, compilation
 <img src="./station.svg" width="100%" alt="Luna waits 0 seconds, compiles for 8 and runs for 2. Nova waits 5 seconds, skips compilation and runs for 2.">
 
 <details>
-<summary><img src="./moon.svg" width="32" height="24" align="middle" alt=""> &nbsp; <b>A · Board Luna</b> &nbsp; — &nbsp; No queue</summary>
+<summary><picture><img src="./moon.svg" width="32" height="24" align="middle" alt=""></picture> &nbsp; <b>A · Board Luna</b> &nbsp; — &nbsp; No queue</summary>
 
 **10 seconds** · `0 + 8 + 2`
 
@@ -32,7 +32,7 @@ Luna starts right away, but it needs eight seconds to compile your circuit. Nova
 </details>
 
 <details>
-<summary><img src="./nova.svg" width="32" height="24" align="middle" alt=""> &nbsp; <b>B · Board Nova</b> &nbsp; — &nbsp; Five seconds in line</summary>
+<summary><picture><img src="./nova.svg" width="32" height="24" align="middle" alt=""></picture> &nbsp; <b>B · Board Nova</b> &nbsp; — &nbsp; Five seconds in line</summary>
 
 **7 seconds** · `5 + 0 + 2`
 
