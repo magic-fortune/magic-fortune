@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 190" width="1200" height="380" role="img" aria-labelledby="title">
-<title id="title">Yuhan Chen · @magic-fortune · Quantum systems and research tools</title>
+<title id="title">Yuhan Chen · @magic-fortune · JUST DO IT!</title>
 <defs>
 <clipPath id="frame"><rect width="600" height="190" rx="8"/></clipPath>
 <linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#060d2a" stop-opacity="1"/><stop offset="0.26" stop-color="#17205b" stop-opacity="1"/><stop offset="0.51" stop-color="#433a9c" stop-opacity="1"/><stop offset="0.64" stop-color="#b35db0" stop-opacity="1"/><stop offset="0.74" stop-color="#ff9978" stop-opacity="1"/><stop offset="0.85" stop-color="#ffdc9b" stop-opacity="1"/><stop offset="1" stop-color="#fab583" stop-opacity="1"/></linearGradient>
@@ -371,6 +371,6 @@
 </g>
 <text x="21" y="11.5" fill="#8fe8fc" font-family="Menlo,Consolas,monospace" font-weight="bold" letter-spacing=".9" font-size="12.8">@magic-fortune</text>
 </g>
-<text x="32" y="114" font-weight="500" fill="#ecf1ff" font-size="15.2" font-family="Arial,Helvetica,sans-serif" letter-spacing=".12" stroke="#0b153a" stroke-opacity=".65" stroke-width="1.5" paint-order="stroke">Quantum systems &amp; research tools</text>
+<text x="32" y="114" font-weight="bold" fill="#ecf1ff" font-size="15.2" font-family="Menlo,Consolas,monospace" letter-spacing="2.25" stroke="#0b153a" stroke-opacity=".65" stroke-width="1.5" paint-order="stroke">JUST DO IT!</text>
 </g>
 </svg>
